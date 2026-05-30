@@ -10,6 +10,9 @@ Projekt zrealizowany w ramach laboratorium z przedmiotu Platformy Programistyczn
 
 ## Struktura Projektu i Kluczowe Elementy
 
+<img width="439" height="539" alt="image" src="https://github.com/user-attachments/assets/6e105450-ffed-4212-9b9e-c92ded49d9c5" />
+
+
 ### Moduł Aplikacji i GUI
 * **`Main`**: Główna klasa dziedzicząca po `Application`. Zawiera definicję całego interfejsu układanego przy pomocy kontenerów `VBox` i `HBox`, zarządzanie oknami modalnymi (`Stage`) oraz wyświetlanie niestandardowych notyfikacji (`Popup`).
 
