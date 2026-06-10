@@ -108,7 +108,7 @@ public class HelloApplication extends Application {
         HBox controlBox2 = new HBox(15, operationBox, btnExecute);
         controlBox2.setAlignment(Pos.CENTER);
 
-        Label footerLabel = new Label("Autor: Jan Kowalski");
+        Label footerLabel = new Label("Autor: Kamil Pojedynek");
 
         root.getChildren().addAll(logoView, titleLabel, welcomeLabel, imageBox, controlBox1, controlBox2, footerLabel);
 
